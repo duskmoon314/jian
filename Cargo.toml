@@ -10,7 +10,7 @@ repository = "https://github.com/duskmoon314/jian"
 [dependencies]
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
-gpui-kit = "0.8"
+gpui-kit = "0.9"
 log = "0.4"
 markdown = "1"
 lb-wry = "0.53"
